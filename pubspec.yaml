@@ -1,0 +1,38 @@
+name: arzu_ai_studio
+description: ARZU AI STUDIO
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.32.0
+  firebase_vertexai: ^0.1.1
+  flutter_riverpod: ^2.5.1
+  google_fonts: ^6.2.1
+  flutter_markdown: ^0.7.1
+  markdown: ^7.2.2        # transitive dep of flutter_markdown — listed explicitly
+  flutter_highlighter: ^0.1.1
+  archive: ^3.6.1
+  path_provider: ^2.1.3
+  file_picker: ^8.0.3
+  uuid: ^4.3.3
+  firebase_auth: ^4.0.0
+  firebase_remote_config: ^4.0.0
+  cloud_firestore: ^4.0.0
+  google_sign_in: ^6.2.1
+  shared_preferences: ^2.3.0
+  desktop_drop: ^0.4.4
+  pasteboard: ^0.2.0
+  cross_file: ^0.3.5+2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
